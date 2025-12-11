@@ -1,0 +1,29 @@
+Events Based Mobile App For Android and iOS
+In this project, we created a mobile app for both Android and iOS. Event organizers have the ability to add their events along with details, and users can easily search for these events and purchase tickets.
+
+Here are the tech Stack :
+
+Kotlin for Android
+Swift for iOS
+MERN stack for Backend.
+Database: Mongodb
+SMS API: Twillio
+Server hosted : AWS
+Stripe Payment Gateway
+
+skills:
+Kotlin
+Swift
+Node.js
+Mobile App
+Mobile App Development
+Mobile App Design
+Mobile App Localization
+iOS Development
+Native App Development
+Android
+Smartphone
+iOS
+
+
+https://play.google.com/store/apps/details?id=com.fomoclient

@@ -1,0 +1,31 @@
+Zokapi food deliver
+
+Welcome to our Food Delivery App, designed to bring culinary delights to your doorstep with unparalleled convenience. Here's a snapshot of what our app offers:
+
+1. Diverse Culinary Options:
+2. Seamless Ordering Experience:
+3. Swift Home Delivery:
+4. Explore, Order, Enjoy
+5. User-Friendly Experience:
+
+Our app is designed for ease of use, ensuring a seamless and enjoyable experience for both new and returning users. 
+Navigate effortlessly, track orders, and discover new dining experiences.
+
+skills:
+Mobile App
+Android App Development
+iOS Development
+iOS
+Kotlin
+Mobile App Development
+Native App Development
+Node.js
+React Native
+Swift
+Flutter
+Android
+UI/UX Prototyping
+Web Application
+Laravel
+
+https://apkpure.com/zokapi-food/com.app.zokapi

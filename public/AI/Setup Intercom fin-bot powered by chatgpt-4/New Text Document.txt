@@ -1,0 +1,5 @@
+Setup Intercom fin-bot powered by chatgpt-4
+
+Intercom chatbot workflow and fin-bot(chatgpt-4) that answers FAQ questions asked by customers
+
+gsiexchange.com

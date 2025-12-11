@@ -1,0 +1,19 @@
+Skills and deliverables
+Ecommerce
+Mobile App
+Mobile UI Design
+Mobile App Development
+Mobile App Improvement
+Flutter
+Project description
+
+The e-commerce app built with Flutter experienced a significant increase in user engagement and positive reviews.
+The single codebase approach reduced development time and maintenance efforts.
+Flutter's performance optimization contributed to a smooth user experience.
+
+The primary goal was to develop a feature-rich e-commerce mobile app that could handle product listings, user authentication, a shopping cart system, and secure payment processing.
+
+The decision to adopt Flutter proved beneficial in achieving the client's objectives, providing a cost-effective and efficient solution for cross-platform development in the e-commerce domain.
+
+
+https://play.google.com/store/apps/details?id=com.basket_user

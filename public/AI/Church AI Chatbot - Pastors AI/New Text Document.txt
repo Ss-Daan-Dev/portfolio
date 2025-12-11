@@ -1,0 +1,9 @@
+Church AI Chatbot - Pastors AI
+
+It is designed to assist pastors, ministers, and religious leaders in various aspects of their work. We utilizes technologies related to AI and machine learning, such as natural language processing (NLP), video processing, and cloud services for handling large files and data processing.
+
+Natural Language Processing
+AI Chatbot
+Chatbot Development
+Machine Learning
+GPT Chatbot

@@ -1,0 +1,25 @@
+Emergency Service System CRM & Mobile Application
+
+Skills and deliverables
+ASP.NET MVC
+Smartphone
+CRM Software
+Firebase
+JavaScript
+Mobile App Development
+Server
+RESTful API
+Google Maps API
+SQL
+CRM Development
+Client Management
+Customer Relationship Management
+Project description
+
+Digital Revolution in Sindh Police, advanced CRM system for Emergency Response Centre and Mobile Apps for Citizens & Police Officials. We were responsible for: Android Development | iOS Development | Web Dashboard | Back-end development
+
+Our main objective was to provide a competent and efficient system where citizens can easily contact Karachi Police Emergency Service, submit general complains and Police can provide instant response on real time basis.
+
+Through this digital transformation, Police Officers and concerned department may take suitable action to help. It will work as an online platform between the citizens of Karachi & City Police Department.
+
+https://play.google.com/store/apps/details?id=com.onefivecitizen
