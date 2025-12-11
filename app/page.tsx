@@ -981,7 +981,7 @@ export default function Home() {
 							>
 								<Github className="w-6 h-6" />
 							</a> */}
-							<a
+							{/* <a
 								href="https://www.linkedin.com/in/volodymyr-bozhlarovskyi-867a67355/"
 								target="_blank"
 								rel="noopener noreferrer"
@@ -992,7 +992,7 @@ export default function Home() {
 								}`}
 							>
 								<Linkedin className="w-6 h-6" />
-							</a>
+							</a> */}
 							<a
 								href="mailto:kondev0213@gmail.com"
 								className={`p-3 rounded-full transition-colors ${
